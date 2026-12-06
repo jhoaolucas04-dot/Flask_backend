@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Usuários - Flask MVC
 
 Projeto web feito em Python com Flask usando a arquitetura MVC, com cadastro, login, perfil de usuário e painel administrativo.
@@ -59,3 +60,6 @@ Depois é só acessar `http://127.0.0.1:5000` no navegador.
 - **Admin:** `admin@email.com` / `admin123`
 - **Comum:** `marlon@email.com` / `senha123`
 
+=======
+# Flask_backend
+>>>>>>> 0955060d39d3bf224151cb3cad121ce62b5ee2f8
