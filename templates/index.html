@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="page-home">
+    <h1>Sistema Web Flask MVC</h1>
+    <p class="subtitle">Aplicação de cadastro e controle de usuários feita para a disciplina do 4º período.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <h3>Padrão MVC</h3>
+            <p>Organização do projeto dividida entre Models, Views (Jinja2) e Controllers.</p>
+        </div>
+        <div class="card">
+            <h3>Banco de Dados</h3>
+            <p>Integração com MySQL utilizando SQLAlchemy para manipulação das tabelas.</p>
+        </div>
+        <div class="card">
+            <h3>Controle de Acesso</h3>
+            <p>Sistema de login com sessão e restrição de páginas para usuários comuns e administradores.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
