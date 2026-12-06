@@ -58,4 +58,4 @@ Depois é só acessar `http://127.0.0.1:5000` no navegador.
 
 - **Admin:** `admin@email.com` / `admin123`
 - **Comum:** `marlon@email.com` / `senha123`
-# trabalho_flask
+
